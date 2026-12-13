@@ -3,7 +3,7 @@
 
 package:
   name: r-readods
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a2737af22fbd6529c2331427c8725be8870aab5171b3f23ff2e302b6930051ac
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
